@@ -1,0 +1,30 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		}
+	],
+	"settings": {
+		"git.ignoreLimitWarning": true,
+		"sqltools.connections": [
+			{
+				"previewLimit": 50,
+				"driver": "SQLite",
+				"name": "Petshop",
+				"database": "/home/leonardo/leoteste/petshop.sqlite"
+			},
+			{
+				"previewLimit": 50,
+				"driver": "SQLite",
+				"name": "Bruto",
+				"database": "${workspaceFolder:leoteste}/cursopython/Zepequeno/zepequeno_bruto.sqlite"
+			},
+			{
+				"previewLimit": 50,
+				"driver": "SQLite",
+				"name": "DW",
+				"database": "/home/leonardo/cursopython/Zepequeno/zepequeno_dw.sqlite"
+			}
+		]
+	}
+}
